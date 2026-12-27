@@ -566,3 +566,4 @@ def on_chip_calibration_json(occ_json_file, host_assistance):
                    '"resize factor": 1\n' + \
                    '}'
     return occ_json
+# Throwaway LibCI check, do not merge
